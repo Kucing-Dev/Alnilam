@@ -1,0 +1,9 @@
+{
+  "langrev": "1",
+  "warnings": [ "no-unused" ],
+  "linked-libraries": [ "ssl", "crypto" ],
+  "sources": [ "src/**" ],
+  "output": "build",
+  "version": "1.2.0",
+  "targets": { "alnilam": { "type": "executable" } }
+}

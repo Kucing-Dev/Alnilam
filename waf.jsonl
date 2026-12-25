@@ -1,0 +1,8 @@
+{"ts":1798084554,"ip":"127.0.0.1","action":"allow","method":"HEAD","target":"/","reason":"","sample":""}
+{"ts":1798084584,"ip":"127.0.0.1","action":"block","method":"GET","target":"/?url=http://127.0.0.1/","reason":"tujuan IPv4 internal/khusus","sample":"http://127.0.0.1/"}
+{"ts":1798084700,"ip":"127.0.0.1","action":"block","method":"GET","target":"/?url=http://2130706433/","reason":"penulisan IP disamarkan","sample":"http://2130706433/"}
+{"ts":1798084770,"ip":"127.0.0.1","action":"block","method":"POST","target":"/","reason":"tujuan IPv4 internal/khusus","sample":"http://10.0.0.5/"}
+{"ts":1798084807,"ip":"127.0.0.1","action":"block","method":"GET","target":"/?url=http%253A%252F%252F169.254.169.254","reason":"tujuan IPv4 internal/khusus","sample":"http://169.254.169.254"}
+{"ts":1798084920,"ip":"127.0.0.1","action":"block","method":"GET","target":"/?url=http://0x7f000001/","reason":"penulisan IP disamarkan","sample":"http://0x7f000001/"}
+{"ts":1798084938,"ip":"127.0.0.1","action":"allow","method":"GET","target":"/search?q=alnilam","reason":"","sample":""}
+{"ts":1798084958,"ip":"127.0.0.1","action":"allow","method":"GET","target":"/?next=/home","reason":"","sample":""}
